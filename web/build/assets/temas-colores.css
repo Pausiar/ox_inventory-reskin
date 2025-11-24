@@ -1,0 +1,304 @@
+/* ====================================
+   VARIANTES DE COLORES - OX INVENTORY
+   Copia y pega estas variables en custom-redesign.css
+   ==================================== */
+
+/* ========================================
+   🔵 TEMA AZUL (PREDETERMINADO - ACTUAL)
+   ======================================== */
+:root {
+  --primary-bg: rgba(15, 23, 42, 0.95);
+  --secondary-bg: rgba(30, 41, 59, 0.9);
+  --accent-color: #3b82f6;
+  --accent-hover: #2563eb;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: rgba(59, 130, 246, 0.3);
+  --slot-bg: rgba(15, 23, 42, 0.8);
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+}
+
+/* ========================================
+   🟢 TEMA VERDE ESMERALDA
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(6, 28, 21, 0.95);
+  --secondary-bg: rgba(20, 48, 38, 0.9);
+  --accent-color: #10b981;
+  --accent-hover: #059669;
+  --text-primary: #f1f5f9;
+  --text-secondary: #d1fae5;
+  --border-color: rgba(16, 185, 129, 0.3);
+  --slot-bg: rgba(6, 28, 21, 0.8);
+  --success-color: #34d399;
+  --warning-color: #fbbf24;
+  --danger-color: #f87171;
+}
+*/
+
+/* ========================================
+   🟣 TEMA PÚRPURA NEÓN
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(24, 10, 48, 0.95);
+  --secondary-bg: rgba(44, 20, 68, 0.9);
+  --accent-color: #a855f7;
+  --accent-hover: #9333ea;
+  --text-primary: #faf5ff;
+  --text-secondary: #e9d5ff;
+  --border-color: rgba(168, 85, 247, 0.3);
+  --slot-bg: rgba(24, 10, 48, 0.8);
+  --success-color: #34d399;
+  --warning-color: #fbbf24;
+  --danger-color: #f87171;
+}
+*/
+
+/* ========================================
+   🔴 TEMA ROJO CARMESÍ
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(30, 10, 10, 0.95);
+  --secondary-bg: rgba(50, 20, 20, 0.9);
+  --accent-color: #ef4444;
+  --accent-hover: #dc2626;
+  --text-primary: #fef2f2;
+  --text-secondary: #fecaca;
+  --border-color: rgba(239, 68, 68, 0.3);
+  --slot-bg: rgba(30, 10, 10, 0.8);
+  --success-color: #22c55e;
+  --warning-color: #fbbf24;
+  --danger-color: #991b1b;
+}
+*/
+
+/* ========================================
+   🟡 TEMA DORADO/NARANJA
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(30, 20, 5, 0.95);
+  --secondary-bg: rgba(45, 30, 10, 0.9);
+  --accent-color: #f59e0b;
+  --accent-hover: #d97706;
+  --text-primary: #fffbeb;
+  --text-secondary: #fde68a;
+  --border-color: rgba(245, 158, 11, 0.3);
+  --slot-bg: rgba(30, 20, 5, 0.8);
+  --success-color: #84cc16;
+  --warning-color: #fb923c;
+  --danger-color: #dc2626;
+}
+*/
+
+/* ========================================
+   🌊 TEMA CIAN/TURQUESA
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(8, 28, 36, 0.95);
+  --secondary-bg: rgba(15, 42, 54, 0.9);
+  --accent-color: #06b6d4;
+  --accent-hover: #0891b2;
+  --text-primary: #ecfeff;
+  --text-secondary: #a5f3fc;
+  --border-color: rgba(6, 182, 212, 0.3);
+  --slot-bg: rgba(8, 28, 36, 0.8);
+  --success-color: #14b8a6;
+  --warning-color: #fbbf24;
+  --danger-color: #ef4444;
+}
+*/
+
+/* ========================================
+   🌸 TEMA ROSA/MAGENTA
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(36, 10, 30, 0.95);
+  --secondary-bg: rgba(54, 20, 45, 0.9);
+  --accent-color: #ec4899;
+  --accent-hover: #db2777;
+  --text-primary: #fdf2f8;
+  --text-secondary: #fbcfe8;
+  --border-color: rgba(236, 72, 153, 0.3);
+  --slot-bg: rgba(36, 10, 30, 0.8);
+  --success-color: #22c55e;
+  --warning-color: #fbbf24;
+  --danger-color: #dc2626;
+}
+*/
+
+/* ========================================
+   ⚪ TEMA BLANCO/MINIMALISTA
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(255, 255, 255, 0.95);
+  --secondary-bg: rgba(243, 244, 246, 0.9);
+  --accent-color: #3b82f6;
+  --accent-hover: #2563eb;
+  --text-primary: #111827;
+  --text-secondary: #374151;
+  --border-color: rgba(209, 213, 219, 0.8);
+  --slot-bg: rgba(249, 250, 251, 0.8);
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+}
+
+/* Ajustes adicionales para tema claro */
+.context-menu-item,
+.inventory-slot-label-text,
+.tooltip-wrapper p {
+  color: var(--text-primary) !important;
+}
+
+.inventory-slot-number {
+  color: #ffffff !important;
+}
+*/
+
+/* ========================================
+   ⚫ TEMA OSCURO TOTAL (MODO NOCTURNO)
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(0, 0, 0, 0.98);
+  --secondary-bg: rgba(17, 17, 17, 0.95);
+  --accent-color: #3b82f6;
+  --accent-hover: #2563eb;
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --border-color: rgba(75, 85, 99, 0.5);
+  --slot-bg: rgba(0, 0, 0, 0.85);
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+}
+*/
+
+/* ========================================
+   🌈 TEMA ARCOÍRIS (GRADIENTES)
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(15, 23, 42, 0.95);
+  --secondary-bg: rgba(30, 41, 59, 0.9);
+  --accent-color: #8b5cf6;
+  --accent-hover: #7c3aed;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: rgba(168, 85, 247, 0.3);
+  --slot-bg: rgba(15, 23, 42, 0.8);
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+}
+
+/* Gradiente para el número de slot */
+.inventory-slot-number {
+  background: linear-gradient(135deg, #ec4899, #8b5cf6, #3b82f6) !important;
+}
+
+/* Gradiente para botones */
+.inventory-control .inventory-control-button {
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6) !important;
+}
+
+.inventory-control .inventory-control-button:hover {
+  background: linear-gradient(135deg, #7c3aed, #2563eb) !important;
+}
+*/
+
+/* ========================================
+   🎮 TEMA GAMING (VERDE Y NEGRO)
+   ======================================== */
+/*
+:root {
+  --primary-bg: rgba(5, 15, 5, 0.95);
+  --secondary-bg: rgba(10, 25, 10, 0.9);
+  --accent-color: #00ff41;
+  --accent-hover: #00cc33;
+  --text-primary: #00ff41;
+  --text-secondary: #7fffaa;
+  --border-color: rgba(0, 255, 65, 0.3);
+  --slot-bg: rgba(0, 0, 0, 0.9);
+  --success-color: #00ff41;
+  --warning-color: #ffff00;
+  --danger-color: #ff0040;
+}
+
+/* Efecto scanline para tema gaming */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 255, 65, 0.03) 0px,
+    rgba(0, 255, 65, 0.03) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+*/
+
+/* ========================================
+   INSTRUCCIONES DE USO
+   ======================================== */
+
+/*
+  CÓMO CAMBIAR EL TEMA:
+
+  1. Abre el archivo: custom-redesign.css
+  
+  2. Encuentra la sección ':root' al inicio (líneas 7-18)
+  
+  3. Elimina o comenta (con /* *\/) las variables actuales
+  
+  4. Copia las variables del tema que te guste de arriba
+  
+  5. Pega las nuevas variables en la sección ':root'
+  
+  6. Guarda el archivo
+  
+  7. Reinicia el recurso: restart ox_inventory
+  
+  8. ¡Disfruta de tu nuevo tema!
+
+  NOTA: Algunos temas incluyen estilos adicionales debajo
+        de las variables. Asegúrate de copiarlos también.
+*/
+
+/* ========================================
+   CREAR TU PROPIO TEMA PERSONALIZADO
+   ======================================== */
+
+/*
+  GUÍA DE COLORES:
+
+  --primary-bg: Fondo principal del inventario
+  --secondary-bg: Fondo secundario (labels, headers)
+  --accent-color: Color principal de botones y highlights
+  --accent-hover: Color al pasar el mouse sobre elementos
+  --text-primary: Color de texto principal
+  --text-secondary: Color de texto secundario
+  --border-color: Color de bordes (usa rgba con transparencia)
+  --slot-bg: Fondo de los slots del inventario
+  --success-color: Color para mensajes de éxito
+  --warning-color: Color para advertencias
+  --danger-color: Color para errores/peligro
+
+  CONSEJO: Usa https://coolors.co para generar paletas de colores
+*/
